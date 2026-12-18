@@ -1,3 +1,5 @@
+Moved to https://github.com/My-Exotic-Fruit-Work/The-Greengrocer-Recode
+
 # [The Greengrocer](https://thegreengrocerbymef.com) by [My Exotic Fruit](https://myexoticfruit.com/)
 
 My Exotic Fruit owns an in person store, and it seems appropriate to have a website for this. So here it is!
